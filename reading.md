@@ -13,10 +13,17 @@ We meet on a weely basis to discuss recent research papers. Here is the schedule
 
 | Date | Speaker | Title 
 | ----- | ------- | -----
-| 25/12/26 | Danushka |
+| 19/02/27 | Tianhui |
+| 12/02/27 | Tulika |
+| 05/02/27 | Mike |
+| 29/01/27 |  Procheta |
+| 22/01/27 | Toko |
+| 15/01/27 | Jodie |
+| 08/01/27 | Huda |
 | 18/12/26 | Charan|
 | 11/12/26 | Keren|
-| 04/12/26 | Tianhui|
+| 04/12/26| Danushka |
+| 06/11/26 | Tianhui| [Agent-Pro: Learning to Evolve via Policy-Level Reflection and Optimization](https://aclanthology.org/2024.acl-long.292/)
 | 30/10/26 | Tulika| [Multi-turn Evaluation of Anthropomorphic Behaviours in Large Language Models](https://arxiv.org/abs/2502.07077)
 | 23/10/26 | Mike| [When Facts Change: Temporal Knowledge Conflict Resolution in LLMs](https://aclanthology.org/2026.findings-acl.103.pdf)
 | 16/10/26 | Procheta| [GitSwarm: Decentralized Compounding Inference](https://arxiv.org/abs/2610.04862v1)
